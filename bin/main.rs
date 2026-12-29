@@ -34,11 +34,11 @@ struct Args {
     //     help = "Optionally ignore files with a .gitignore (or similar file); for example: --use-ignore-file=.gitignore"
     // )]
     // use_ignore_file: Option<PathBuf>,
-    /// Input file
+    /// Input file or directory
     #[clap(
         short,
         long,
-        help = "Required; rust file(s) to read type information from",
+        help = "Rust file or directory to scan recursively for .rs files; repeat for multiple inputs",
         required = true
     )]
     input: Vec<PathBuf>,

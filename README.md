@@ -89,7 +89,12 @@ type UTC = number
 
 ## Multiple Inputs
 
-You can specify many inputs (directories and/or files) using the `-i` flag multiple times, like so:
+Pass a Rust file or a directory to `-i` (`--input`). For a directory, tsync
+looks for `.rs` files recursively. For example, `tsync -i src -o types.d.ts`
+includes items marked with `#[tsync]` in both `src/lib.rs` and
+`src/models/author.rs`. No extra flag is needed.
+
+Repeat `-i` to combine inputs:
 
 ```sh
 tsync -i directory1 -i directory2 -o types.d.ts

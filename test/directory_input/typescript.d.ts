@@ -38,3 +38,7 @@ interface Chapter {
 
 /** Time in UTC seconds */
 type UTC = number
+
+interface Author {
+  name: string;
+}
